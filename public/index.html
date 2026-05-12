@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Contact Form</h2>
+
+  <form id="contactForm">
+
+    <input 
+      type="text" 
+      id="name" 
+      placeholder="Enter Name"
+      required
+    >
+
+    <input 
+      type="email" 
+      id="email" 
+      placeholder="Enter Email"
+      required
+    >
+
+    <textarea 
+      id="message" 
+      placeholder="Enter Message"
+      required
+    ></textarea>
+
+    <button type="submit">
+      Send Message
+    </button>
+
+  </form>
+
+  <p id="responseMsg"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
